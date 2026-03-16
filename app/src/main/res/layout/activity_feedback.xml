@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="20dp"
+    android:background="@drawable/bg2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Feedback Form"
+            android:textSize="35sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            />
+
+        <EditText
+            android:id="@+id/ne1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your_Name"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/rounded_corner"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/e2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your_Email"
+            android:layout_marginTop="40dp"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/rounded_corner"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+        <EditText
+            android:id="@+id/mex"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your_mobile_no"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/rounded_corner"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:text="Rate us"
+            android:layout_marginTop="40dp"
+            android:textStyle="bold"
+            android:textSize="25dp">
+
+        </TextView>
+
+
+        <RatingBar
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="25dp">
+
+        </RatingBar>
+
+        <EditText
+            android:id="@+id/fex"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Write_your_feedback_here"
+            android:gravity="top"
+            android:background="@drawable/rounded_corner"
+            android:padding="12dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="20dp"
+            android:inputType="textMultiLine"/>
+
+        <Button
+            android:id="@+id/btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit Feedback"
+            android:backgroundTint="#C11C84"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"/>
+
+        <Button
+            android:id="@+id/vbbtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#C11C84"
+            android:padding="15dp"
+            android:text="View Feedbacks"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</ScrollView>
